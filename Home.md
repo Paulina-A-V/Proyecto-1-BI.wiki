@@ -1,1 +1,3 @@
-Welcome to the Proyecto-1-BI wiki!
+Wiki para el Proyecto 1 del curso Inteligencia de Negocios (ISIS-3301)
+
+[Entrega 1](https://github.com/Paulina-A-V/Proyecto-1-BI/wiki/Home/Entrega-1)
