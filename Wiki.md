@@ -1,1 +1,0 @@
-Wiki para el Proyecto 1 del curso Inteligencia de Negocios (ISIS-3301)
