@@ -10,10 +10,16 @@
 | Entrega de los datos de prueba compartidos, en formato csv, con la etiqueta asignada por el modelos               | -  |
 | Entrega del video y enlace al mismo   |   -  |
 
-ÍNDICE
+[Video explicativo](https://youtu.be/-P803rIw-Cg?si=RQPX1cFkxHbDLlmz)
+
+[Documento](https://github.com/user-attachments/files/18926633/Graficos.y.Tablas.Entrega.1.pdf)
+
+ÍNDICE DE classification.ipynb
 
 1. Carga de datos
 2. Entendimiento de datos
 3. Procesamiento y limpieza de datos
 4. Modelos 
-5. 
+5. Análisis y recomendaciones
+6. Descripción de resultados
+7. Predicciones
