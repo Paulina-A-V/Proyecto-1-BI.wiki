@@ -3,8 +3,6 @@
 
 [Canvas de aprendizaje autómatico](https://www.canva.com/design/DAGfYL4uJOU/_-dZtxHwn0ezFGy2f3Y8Pg/edit?utm_content=DAGfYL4uJOU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-_Aunque se hace entrega de un documento que sintetiza los resultados para mayor detalle se recomienda ver el notebook classification.ipynb, en donde se tiene un análisis más detallado y contextualizado con el proceso_
-
 | **Entregable**        | **Link de la ubicación del entregable** |
 |------------------|----------------------|
 | Documento que describa cómo fue aplicada la metodología de analítica de textos y los resultados obtenidos en cada fase     | Todo el análisis y resultados se encuentra dentro del mismo notebook contextualizado  |
