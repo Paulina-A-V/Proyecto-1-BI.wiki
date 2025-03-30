@@ -1,6 +1,8 @@
 Video:
 
 Documento:
+[DocumentoProyecto1-Etapa2.docx](https://github.com/user-attachments/files/19523584/DocumentoProyecto1-Etapa2.docx)
+
 
 RETOS Y SOLUCIONES
 
